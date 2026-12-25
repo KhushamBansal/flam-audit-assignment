@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Flam's supplied materials must remain local, not in the public repository.
+/starter_kit/
